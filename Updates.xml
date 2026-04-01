@@ -1,0 +1,76 @@
+<Updates>
+ <ApplicationName>{AnyApplication}</ApplicationName>
+ <ApplicationVersion>1.0.0</ApplicationVersion>
+ <Checksum>true</Checksum>
+ <PackageUpdate>
+  <Name>com.e2i.freerocks.beta</Name>
+  <DisplayName>FreeRocks (Beta)</DisplayName>
+  <Description>Versión experimental con nuevas funciones</Description>
+  <Icon>favicon.ico</Icon>
+  <Version>2.3.0-beta1</Version>
+  <Dependencies>com.e2i.freerocks.core</Dependencies>
+  <ReleaseDate>2026-04-01</ReleaseDate>
+  <Default>false</Default>
+  <UpdateFile CompressedSize="4134091" OS="Any" UncompressedSize="7514664"/>
+  <DownloadableArchives>content.7z</DownloadableArchives>
+  <SHA1>82823bf7d4bfdabdc687da321670affa4b7486a9</SHA1>
+ </PackageUpdate>
+ <PackageUpdate>
+  <Name>com.e2i.freerocks.core</Name>
+  <DisplayName>FreeRocks Core</DisplayName>
+  <Description>Librerías compartidas (Qt, QML, OpenCV, etc.).</Description>
+  <Version>2.3.0</Version>
+  <ReleaseDate>2026-04-01</ReleaseDate>
+  <Default>true</Default>
+  <Visible>false</Visible>
+  <UpdateFile CompressedSize="50798761" OS="Any" UncompressedSize="197717570"/>
+  <DownloadableArchives>generic.7z,iconengines.7z,imageformats.7z,networkinformation.7z,platforminputcontexts.7z,platforms.7z,qml.7z,qmltooling.7z,sqldrivers.7z,tls.7z,translations.7z,content.7z</DownloadableArchives>
+  <SHA1>66170bfba62eaf6614b287037edb29b0fac58895</SHA1>
+ </PackageUpdate>
+ <PackageUpdate>
+  <Name>com.e2i.freerocks.rc</Name>
+  <DisplayName>FreeRocks (Release Candidate)</DisplayName>
+  <Description>Aplicación Freerocks para la visualización de imagenes termicas en tiempo real desde una camara de video, con el objetivo de ralizar la detección de caida de rocas.</Description>
+  <Icon>favicon.ico</Icon>
+  <Version>2.3.0-rc1</Version>
+  <Dependencies>com.e2i.freerocks.core</Dependencies>
+  <ReleaseDate>2026-04-01</ReleaseDate>
+  <Default>false</Default>
+  <UpdateFile CompressedSize="4134091" OS="Any" UncompressedSize="7514664"/>
+  <DownloadableArchives>content.7z</DownloadableArchives>
+  <SHA1>b56e15a15e8c8f3a5ebe14732d05e4c2d205599f</SHA1>
+ </PackageUpdate>
+ <PackageUpdate>
+  <Name>com.e2i.freerocks.stable</Name>
+  <DisplayName>FreeRocks (Stable)</DisplayName>
+  <Description>Aplicación Freerocks para la visualización de imagenes termicas en tiempo real desde una camara de video, con el objetivo de ralizar la detección de caida de rocas.</Description>
+  <Icon>favicon.ico</Icon>
+  <Version>2.3.0</Version>
+  <Dependencies>com.e2i.freerocks.core</Dependencies>
+  <ReleaseDate>2026-04-01</ReleaseDate>
+  <Default>true</Default>
+  <Visible>false</Visible>
+  <Script>installscript.qs</Script>
+  <UpdateFile CompressedSize="4134394" OS="Any" UncompressedSize="7523409"/>
+  <DownloadableArchives>content.7z</DownloadableArchives>
+  <UserInterfaces>freerocksoptions.ui</UserInterfaces>
+  <Licenses>
+   <License file="license.txt" name="Acuerdo de licencia de usuario final"/>
+  </Licenses>
+  <SHA1>45c6bd87d2a8705f190d74a1431002c21edcb1da</SHA1>
+ </PackageUpdate>
+ <PackageUpdate>
+  <Name>com.e2i.spinnaker</Name>
+  <DisplayName>Spinnaver v4.3.0.189</DisplayName>
+  <Description>Spinnaker SDK v4.3.0.189.</Description>
+  <Version>4.3.0.189</Version>
+  <ReleaseDate>2026-04-01</ReleaseDate>
+  <Default>true</Default>
+  <Script>installscript.qs</Script>
+  <UpdateFile CompressedSize="240184665" OS="Any" UncompressedSize="247989048"/>
+  <DownloadableArchives>content.7z</DownloadableArchives>
+  <SHA1>46ff2aa84db39301ac9f35a4fde8366476aa5276</SHA1>
+ </PackageUpdate>
+ <SHA1>1b428b5eb2656234f7e5a7e70496777ffec84f73</SHA1>
+ <MetadataName>2026-04-01-0220_meta.7z</MetadataName>
+</Updates>
